@@ -2,7 +2,7 @@
     <svg class="pencil" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4v-2m10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1 2.1 2.1Z"></path></svg>
   </a>
   
-# gtfs-realtime-bindings [![Join the MobilityData chat](https://img.shields.io/badge/chat-on%20slack-red)](https://bit.ly/mobilitydata-slack)
+# gtfs-realtime-bindings [![Join the MobilityData chat](https://img.shields.io/badge/chat-on%20slack-red)](https://share.mobilitydata.org/slack)
 
 Language bindings generated from the
 [GTFS Realtime](https://github.com/google/transit/tree/master/gtfs-realtime) protocol
@@ -35,15 +35,21 @@ published as packages to facilitate their use in other projects.
 
 * [.NET](dotnet.md)
 * [Java](java.md)
-* [JavaScript / Node.js](nodejs.md)
+* [JavaScript / TypeScript / Node.js](nodejs.md)
 * [Python](python.md)
 * [Golang](golang.md)
 * ~~[Ruby](ruby.md)~~ *(Deprecated as of early 2019)*
-* ~~[PHP](php.md)~~ *(Deprecated as of early 2019)*
+* ~~[PHP](php.md)~~ *(Deprecated as of early 2019; see [Third-Party Bindings](#third-party-bindings))*
 
 ## Other Languages
 
 We don't provide generated code for C++, use the official protoc compiler for that (from [here](https://developers.google.com/protocol-buffers/docs/downloads) or [here](https://github.com/google/protobuf))
+
+### Third-Party Bindings
+
+These bindings are maintained outside this project:
+
+* PHP: [gtfs-realtime-php](https://github.com/FivePaths/gtfs-realtime-php), published on Packagist as [`gtfs-media/gtfs-realtime-php`](https://packagist.org/packages/gtfs-media/gtfs-realtime-php) (GPL-3.0-or-later)
 
 Are we missing your favorite language? Consider contributing:
 
